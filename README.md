@@ -2,7 +2,7 @@
 
 NetherStar Launcher hub & curated Minecraft performance mod library — built in the **NetherStar Obsidian** design system (`#09090B` / `#121216` / `#F8FAFC`).
 
-**Live site:** https://luxwalls.github.io/netherstar/
+**Live site:** https://luxwalls.github.io/netherstar-website/
 
 ## Features
 
